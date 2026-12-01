@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Francisco Alfredo Sabena · Forward Deployed Engineer</title>
+  <meta name="description" content="Francisco Alfredo Sabena: Forward Deployed Engineer and AI Solutions Architect. An interactive CV told through six operating systems.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="power">
+  <header class="hud">
+    <div class="hud-left">
+      <span class="hud-name">Francisco A. Sabena</span>
+      <nav class="hud-ch" id="hudCh" aria-label="Chapters"></nav>
+    </div>
+    <div class="hud-right">
+      <div class="lang" id="langGroup" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button type="button" class="icon-btn" id="mute" aria-pressed="false" aria-label="Mute sound">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+      </button>
+      <a class="pdf-btn" id="pdf" href="../CV-Francisco-Alfredo-Sabena-EN.pdf" download="CV-Francisco-Alfredo-Sabena-EN.pdf" aria-label="Download CV (PDF)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span class="long">Download CV (PDF)</span><span class="short">CV</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="stage" aria-live="off"></main>
+
+  <div class="hint" id="hint" hidden>press any key to skip</div>
+  <button type="button" class="next-btn" id="nextBtn" hidden>next →</button>
+
+  <noscript>
+    <p class="noscript">This CV needs JavaScript. Download the PDF instead:
+      <a href="../CV-Francisco-Alfredo-Sabena-EN.pdf">English</a> ·
+      <a href="../CV-Francisco-Alfredo-Sabena-ES.pdf">Español</a></p>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
