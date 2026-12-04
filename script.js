@@ -10,8 +10,8 @@
 
   /* ---------- 1. Config + i18n ---------- */
   const PDF = {
-    en: '../CV-Francisco-Alfredo-Sabena-EN.pdf',
-    es: '../CV-Francisco-Alfredo-Sabena-ES.pdf',
+    en: 'CV-Francisco-Alfredo-Sabena-EN.pdf',
+    es: 'CV-Francisco-Alfredo-Sabena-ES.pdf',
   };
 
   const CH = [
@@ -40,6 +40,10 @@
         key: 'Press any key to turn on',
         tap: 'Tap to turn on',
         sub: 'Sound is on. Mute it anytime, top right.',
+        skip: 'Skip intro →',
+        dlTitle: 'Download the CV',
+        dlSub: 'Same content, PDF format.',
+        back: '← Or watch the story',
       },
       opening: [
         'This is not a CV.',
@@ -63,7 +67,7 @@
         phone: 'Tía Gabriela (on the phone): "c, d, space, u, s, e, r..."',
         loading: 'LOADING...',
         pressEnter: 'PRESS ENTER',
-        pkAlt: 'Pixel art: a caveman with a club, and a dinosaur walking by',
+        pkAlt: 'Prehistorik title screen: a caveman with a club, a dinosaur and a bear',
         gabriela: 'Tía Gabriela: "Okay, now press enter."',
         closing: [
           'It worked.',
@@ -92,7 +96,7 @@
         menu: ['File', 'Edit', 'Search', 'Help'],
         readme: [
           'School years.',
-          'The game is Supaplex now, the Boulder Dash clone from 1991.',
+          'The game is Supaplex now.',
           '',
           'No more calling Tía Gabriela.',
           'I open things myself now.',
@@ -113,11 +117,14 @@
         mycompMsg: 'Nothing interesting in here yet. Try readme.txt.',
         ok: 'OK',
         supTitle: 'SUPAPLEX',
-        supStatus: 'LEVEL 001 · arrow keys not included',
-        supAlt: 'Pixel art: a red ball in a green circuit maze',
+        supStatus: 'LEVEL 001 · move Murphy with the arrow keys',
+        supStart: 'click or press a key to play',
+        supWin: 'LEVEL COMPLETE!',
+        supAlt: 'Supaplex title screen: Murphy, a smiling red ball',
+        supMaze: 'Supaplex level: a red ball in a green circuit maze',
         photoTitle: 'childhood.bmp - Imaging',
-        photoStatus: 'childhood.bmp · 320×240 · 256 colors',
-        photoAlt: 'Pixel art: a kid sitting at a desk in front of a beige CRT computer',
+        photoStatus: 'childhood.bmp · 12/07/1998',
+        photoAlt: 'Photo, July 1998: a kid at a beige PC playing Supaplex, smiling at the camera',
         shuttingDown: 'Windows is shutting down...',
         safe: "It's now safe to turn off\nyour computer.",
         minimize: 'Minimize', maximize: 'Maximize', close: 'Close',
@@ -145,6 +152,10 @@
         key: 'Presioná cualquier tecla para encender',
         tap: 'Tocá para encender',
         sub: 'Con sonido. Podés silenciarlo arriba a la derecha.',
+        skip: 'Saltar intro →',
+        dlTitle: 'Descargar el CV',
+        dlSub: 'El mismo contenido, en PDF.',
+        back: '← O mirá la historia',
       },
       opening: [
         'Esto no es un CV.',
@@ -168,7 +179,7 @@
         phone: 'Tía Gabriela (por teléfono): "c, d, espacio, u, s, e, r..."',
         loading: 'CARGANDO...',
         pressEnter: 'APRETÁ ENTER',
-        pkAlt: 'Pixel art: un cavernícola con un garrote y un dinosaurio que pasa',
+        pkAlt: 'Pantalla de título de Prehistorik: un cavernícola con un garrote, un dinosaurio y un oso',
         gabriela: 'Tía Gabriela: "Ahora sí, apretá enter."',
         closing: [
           'Funcionó.',
@@ -197,7 +208,7 @@
         menu: ['Archivo', 'Edición', 'Buscar', 'Ayuda'],
         readme: [
           'Años de escuela.',
-          'Ahora el juego es Supaplex, el clon de Boulder Dash de 1991.',
+          'Ahora el juego es Supaplex.',
           '',
           'Ya no llamo a la tía Gabriela.',
           'Ahora abro las cosas yo solo.',
@@ -218,11 +229,14 @@
         mycompMsg: 'Todavía no hay nada interesante acá. Probá readme.txt.',
         ok: 'Aceptar',
         supTitle: 'SUPAPLEX',
-        supStatus: 'NIVEL 001 · flechitas no incluidas',
-        supAlt: 'Pixel art: una pelota roja en un laberinto de circuitos verde',
+        supStatus: 'NIVEL 001 · mové a Murphy con las flechas',
+        supStart: 'click o una tecla para jugar',
+        supWin: '¡NIVEL COMPLETO!',
+        supAlt: 'Pantalla de título de Supaplex: Murphy, una pelota roja sonriente',
+        supMaze: 'Nivel de Supaplex: una pelota roja en un laberinto de circuitos verde',
         photoTitle: 'infancia.bmp - Imagen',
-        photoStatus: 'infancia.bmp · 320×240 · 256 colores',
-        photoAlt: 'Pixel art: un chico sentado frente a una computadora con monitor CRT',
+        photoStatus: 'infancia.bmp · 12/07/1998',
+        photoAlt: 'Foto, julio de 1998: un chico frente a una PC beige jugando al Supaplex, sonriendo a la cámara',
         shuttingDown: 'Windows se está cerrando...',
         safe: 'Ahora puede apagar\nel equipo.',
         minimize: 'Minimizar', maximize: 'Maximizar', close: 'Cerrar',
@@ -356,7 +370,7 @@
         intro: ['Today. Still telling computers what to do.', "Now there's a customer on the other end of the line."],
         h: { now: 'Now', before: 'Before this', stack: 'Tech stack', skills: 'Core skills', edu: 'Education & certifications', contact: 'Contact' },
         side: 'Side project',
-        cta: 'Want the boring version?',
+        cta: 'Want the PDF version?',
         ctaBtn: 'Download CV (PDF)',
         footer: 'Made with curiosity since 1999.',
         replay: '↺ Watch it again from the start',
@@ -482,7 +496,7 @@
         intro: ['Hoy. Sigo dándoles órdenes a las computadoras.', 'Ahora del otro lado de la línea hay un cliente.'],
         h: { now: 'Hoy', before: 'Antes de esto', stack: 'Stack técnico', skills: 'Competencias clave', edu: 'Educación y certificaciones', contact: 'Contacto' },
         side: 'Proyecto propio',
-        cta: '¿Querés la versión aburrida?',
+        cta: '¿Querés la versión en PDF?',
         ctaBtn: 'Descargar CV (PDF)',
         footer: 'Hecho con curiosidad desde 1999.',
         replay: '↺ Verlo de nuevo desde el principio',
@@ -508,7 +522,7 @@
       title: 'Industrial Engineering | AI Automation Engineer | AI Solution Architect | Forward Deployed Engineer',
       location: 'Córdoba, Argentina (remote-first)',
       tagline: ['8+ years in tech', 'Customer-facing', 'Zero to production', 'High agency'],
-      summary: "Forward Deployed Engineer with a builder mindset: I embed with the customer's problem, build the solution and take it to production. I work directly with Taller's CTO, turning scattered requests into completed outcomes: tailored product sandboxes and demos, fast AI implementations, customer project launches, compliance (SOC 2 / Vanta) and vendor conversations. I bring 8+ years in data analytics and BI (MicroStrategy, Power BI, SQL, Python) plus hands-on experience shipping production conversational AI: I single-handedly built a multi-tenant cloud-native CRM with AI voice agents (sub-600 ms latency, 20+ features shipped).",
+      summary: "Forward Deployed Engineer with a builder mindset: I embed with the customer's problem, build the solution and take it to production. I work directly with Taller's CTO, turning scattered requests into completed outcomes: tailored product sandboxes and demos, fast AI implementations, customer project launches, compliance (SOC 2 / Vanta) and vendor conversations. I bring 8+ years in data analytics and BI (MicroStrategy, Power BI, SQL, Python) plus hands-on experience shipping production conversational AI: I single-handedly built a multi-tenant cloud-native CRM with AI voice agents (sub-600 ms latency, 20+ features shipped). I move comfortably between technical detail, customer context and business priorities.",
       jobs: [
         { k: 'faesa1', role: 'Data Analysis & Production Control', org: 'FAESA - Fábrica Argentina de Elásticos', dates: '2018 - 2020', tools: 'ETL · Database · Power BI', bullets: [
           'Took part in ETL processes, extracting data from multiple sources to improve data availability.',
@@ -546,7 +560,6 @@
           'Own short-cycle AI implementations (2-4 weeks): custom workflows, PoCs and industry-specific versions, including adapting the platform to non-IT industries.',
           'Take ownership of new projects in their first weeks after kickoff, aligning internal owners and escalating risks, blockers and scope changes with enough context for fast decisions.',
           "Drive compliance work (SOC 2, Vanta, security reviews, policy documentation) and represent the CTO's office in vendor calls with providers such as Slack and Azure.",
-          'Serve as the technical operations point of contact for Recruiting, Placement, CS and Delivery, and structure technical onboarding for interns and new contributors.',
         ] },
       ],
       stack: [
@@ -570,8 +583,8 @@
     es: {
       title: 'Industrial Engineering | AI Automation Engineer | AI Solution Architect | Forward Deployed Engineer',
       location: 'Córdoba, Argentina (remoto)',
-      tagline: ['8+ años en tech', 'Customer-facing', 'De cero a producción', 'High agency'],
-      summary: 'Forward Deployed Engineer con mindset de builder: me meto en el problema del cliente, construyo la solución y la llevo a producción. Trabajo directamente con el CTO de Taller convirtiendo pedidos dispersos en resultados entregados: sandboxes y demos a medida, implementaciones de IA en ciclos cortos, lanzamientos de proyectos de clientes, compliance (SOC 2 / Vanta) y conversaciones con proveedores. Aporto 8+ años en data analytics y BI (MicroStrategy, Power BI, SQL, Python) más experiencia hands-on entregando IA conversacional en producción: construí en solitario un CRM cloud-native multi-tenant con agentes de voz IA (latencia sub-600 ms, +20 features en producción).',
+      tagline: ['+8 años en tecnología', 'De cara al cliente', 'De cero a producción', 'Alta autonomía'],
+      summary: 'Forward Deployed Engineer con perfil builder: me meto en el problema del cliente, construyo la solución y la llevo a producción. Hoy trabajo directamente con el CTO de Taller convirtiendo pedidos dispersos en resultados concretos: sandboxes y demos de producto a medida, implementaciones rápidas de IA, arranque de proyectos con clientes, compliance (SOC 2 / Vanta) y conversaciones con proveedores. Combino más de 8 años en analítica de datos y BI (MicroStrategy, Power BI, SQL, Python) con experiencia construyendo sistemas de IA conversacional en producción: desarrollé en solitario un CRM cloud-native multi-tenant con agentes de voz (latencia <600 ms, +20 funcionalidades entregadas). Me muevo con comodidad entre el detalle técnico, el contexto del cliente y las prioridades del negocio.',
       jobs: [
         { k: 'faesa1', role: 'Análisis de Datos y Control de Producción', org: 'FAESA Fábrica Argentina de Elásticos', dates: '2018 - 2020', tools: 'ETL · Base de datos · Power BI', bullets: [
           'Participé en procesos ETL extrayendo datos de múltiples fuentes para mejorar la disponibilidad de información.',
@@ -609,7 +622,6 @@
           'Lidero implementaciones cortas de IA (2 a 4 semanas): workflows custom, PoCs y versiones por industria, incluida la adaptación de la plataforma a industrias no-IT.',
           'Tomo ownership de proyectos nuevos en sus primeras semanas post-kickoff, alineando responsables internos y escalando riesgos, bloqueos y cambios de alcance con contexto para decidir rápido.',
           'Coordino el trabajo de compliance (SOC 2, Vanta, security reviews, políticas) y represento a la oficina del CTO en llamadas con proveedores como Slack y Azure.',
-          'Soy punto de contacto técnico para Recruiting, Placement, CS y Delivery, y estructuro el onboarding técnico de interns y nuevos colaboradores.',
         ] },
       ],
       stack: [
@@ -815,56 +827,6 @@
   }
 
   /* ---------- 6. Pixel art + icons ---------- */
-  function pixelSVG(rows, pal, cls, label) {
-    const w = Math.max(...rows.map((r) => r.length));
-    let rects = '';
-    rows.forEach((r, y) => {
-      let x = 0;
-      while (x < r.length) {
-        const c = r[x];
-        if (!pal[c]) { x++; continue; }
-        let x2 = x;
-        while (x2 < r.length && r[x2] === c) x2++;
-        rects += `<rect x="${x}" y="${y}" width="${x2 - x}" height="1" fill="${pal[c]}"/>`;
-        x = x2;
-      }
-    });
-    const a11y = label ? `role="img" aria-label="${esc(label)}"` : 'aria-hidden="true"';
-    return `<svg class="${cls}" viewBox="0 0 ${w} ${rows.length}" shape-rendering="crispEdges" ${a11y}>${rects}</svg>`;
-  }
-
-  const CAVEMAN = [
-    '....hhhh......',
-    '...hhhhhh..CC.',
-    '...hsssss.CCCC',
-    '...hsesse.CCC.',
-    '....ssss..cc..',
-    '...fffdf.cc...',
-    '..sffdffscc...',
-    '..s.ffff.c....',
-    '....fdff......',
-    '....s..s......',
-    '....s..s......',
-    '...ss..ss.....',
-  ];
-  const CAVE_PAL = { h: '#3b2314', s: '#f0b27a', e: '#111', f: '#d2691e', d: '#8a3f10', c: '#6b3f17', C: '#a0692e' };
-
-  const DINO = [
-    '...........gggg.',
-    '..........ggeggg',
-    '..........gggggg',
-    '..........ggg...',
-    'g........gggg...',
-    'gg......gggggg..',
-    '.gg...ggggggg...',
-    '..ggggggggggg...',
-    '...gggggggggg...',
-    '....ggg...gg....',
-    '....gg....gg....',
-    '...ggg...ggg....',
-  ];
-  const DINO_PAL = { g: '#1e6b2a', e: '#fff' };
-
   const SUPAPLEX = [
     'wwwwwwwwwwwwwwww',
     'wbbbzbbbbbibbbbw',
@@ -875,9 +837,9 @@
     'wbbbbibb  bbbbew',
     'wwwwwwwwwwwwwwww',
   ];
-  function supaplexSVG(label) {
+  function supaplexSVG(label, grid = SUPAPLEX) {
     let g = '';
-    SUPAPLEX.forEach((r, y) => [...r].forEach((c, x) => {
+    grid.forEach((r, y) => [...r].forEach((c, x) => {
       if (c === 'w') g += `<rect x="${x}" y="${y}" width="1" height="1" fill="#8a8a8a"/><rect x="${x + 0.1}" y="${y + 0.1}" width=".8" height=".8" fill="#6a6a6a"/>`;
       else if (c === 'b') g += `<rect x="${x}" y="${y}" width="1" height="1" fill="#1d5a1d"/><rect x="${x + 0.45}" y="${y + 0.45}" width=".1" height=".1" fill="#3f9a3f"/>`;
       else if (c === 'z') g += `<rect x="${x}" y="${y}" width="1" height="1" fill="#000"/><circle cx="${x + 0.5}" cy="${y + 0.5}" r=".44" fill="#9a9a9a"/><circle cx="${x + 0.38}" cy="${y + 0.36}" r=".12" fill="#ddd"/>`;
@@ -887,26 +849,6 @@
       else g += `<rect x="${x}" y="${y}" width="1" height="1" fill="#000"/>`;
     }));
     return `<svg viewBox="0 0 16 8" role="img" aria-label="${esc(label)}">${g}</svg>`;
-  }
-
-  function childhoodSVG(label) {
-    return `<svg viewBox="0 0 64 48" shape-rendering="crispEdges" role="img" aria-label="${esc(label)}">
-      <rect width="64" height="48" fill="#5b7fa6"/><rect width="64" height="2" fill="#4a6a8f"/>
-      <rect x="4" y="6" width="14" height="10" fill="#f4e3b0"/><rect x="5" y="7" width="12" height="8" fill="#9fd3ff"/><rect x="10" y="7" width="1" height="8" fill="#f4e3b0"/><rect x="5" y="11" width="12" height="1" fill="#f4e3b0"/>
-      <rect x="0" y="44" width="64" height="4" fill="#7a5c3a"/>
-      <rect x="26" y="34" width="38" height="3" fill="#8b5a2b"/><rect x="28" y="37" width="3" height="7" fill="#6b4420"/><rect x="58" y="37" width="3" height="7" fill="#6b4420"/>
-      <rect x="34" y="12" width="22" height="18" fill="#d8cfb0"/><rect x="34" y="29" width="22" height="1" fill="#9c9478"/><rect x="55" y="12" width="1" height="18" fill="#9c9478"/>
-      <rect x="37" y="15" width="16" height="11" fill="#08240a"/>
-      <rect x="38" y="16" width="5" height="1" fill="#33ff33"/><rect x="38" y="18" width="9" height="1" fill="#33ff33"/><rect x="38" y="20" width="3" height="1" fill="#33ff33"/><rect x="42" y="20" width="2" height="1" fill="#33ff33"/><rect x="38" y="22" width="1" height="1" fill="#33ff33"/>
-      <rect x="42" y="30" width="6" height="2" fill="#b8ae8e"/><rect x="38" y="32" width="14" height="2" fill="#d8cfb0"/>
-      <rect x="29" y="33" width="9" height="1" fill="#efe8d2"/>
-      <rect x="7" y="22" width="3" height="15" fill="#2b2b2b"/><rect x="7" y="35" width="15" height="2" fill="#2b2b2b"/><rect x="13" y="37" width="2" height="6" fill="#2b2b2b"/><rect x="9" y="43" width="10" height="1" fill="#2b2b2b"/>
-      <rect x="13" y="16" width="7" height="6" fill="#3b2314"/><rect x="18" y="18" width="3" height="5" fill="#f0b27a"/><rect x="19" y="19" width="1" height="1" fill="#1a1a1a"/><rect x="17" y="22" width="2" height="1" fill="#f0b27a"/>
-      <rect x="12" y="23" width="8" height="11" fill="#d9442b"/>
-      <rect x="18" y="26" width="6" height="2" fill="#b8361f"/><rect x="23" y="28" width="5" height="2" fill="#b8361f"/><rect x="28" y="31" width="2" height="2" fill="#f0b27a"/>
-      <rect x="12" y="33" width="10" height="2" fill="#2f4f8f"/><rect x="20" y="35" width="2" height="7" fill="#2f4f8f"/><rect x="20" y="42" width="4" height="2" fill="#222"/>
-      <rect x="21" y="19" width="1" height="3" fill="#7dff7d" opacity=".35"/>
-    </svg>`;
   }
 
   const ICON = {
@@ -923,13 +865,34 @@
   /* ---------- 7. Scenes ---------- */
 
   // Power-on screen: one gesture unlocks audio for the whole film.
+  let powerPanel = false;
   function scenePower(root) {
     root.classList.add('crt', 'power');
     const p = t().power;
+    powerPanel = false;
+    const dl = (l, label) => `<a class="power-dl-btn" href="${PDF[l]}" download="${PDF[l].split('/').pop()}" lang="${l}">${label}</a>`;
     root.innerHTML = `<div class="power-inner">
-      <button type="button" class="power-btn" aria-label="${esc(touch ? p.tap : p.key)}">${ICON.power}</button>
-      <p class="power-title">${esc(touch ? p.tap : p.key)}</p>
-      <p class="power-sub">${esc(p.sub)}</p></div>`;
+      <div class="power-main">
+        <button type="button" class="power-btn" aria-label="${esc(touch ? p.tap : p.key)}">${ICON.power}</button>
+        <p class="power-title">${esc(touch ? p.tap : p.key)}</p>
+        <p class="power-sub">${esc(p.sub)}</p>
+        <button type="button" class="power-skip" data-noskip>${esc(p.skip)}</button>
+      </div>
+      <div class="power-dl" data-noskip hidden>
+        <p class="power-title">${esc(p.dlTitle)}</p>
+        <p class="power-sub">${esc(p.dlSub)}</p>
+        <div class="power-dl-row">${dl('en', 'CV · English (PDF)')}${dl('es', 'CV · Español (PDF)')}</div>
+        <button type="button" class="power-back">${esc(p.back)}</button>
+      </div></div>`;
+    const main = $('.power-main', root), panel = $('.power-dl', root);
+    $('.power-skip', root).addEventListener('click', () => {
+      powerPanel = true; main.hidden = true; panel.hidden = false;
+      $('.power-dl-btn', panel).focus({ preventScroll: true });
+    });
+    $('.power-back', root).addEventListener('click', () => {
+      powerPanel = false; panel.hidden = true; main.hidden = false;
+      $('.power-btn', root).focus({ preventScroll: true });
+    });
     if (!touch) $('.power-btn', root).focus({ preventScroll: true });
   }
 
@@ -955,9 +918,7 @@
   async function launchPrehistorik(term, seq) {
     const s = t().dos;
     const box = el('div', { class: 'pk', role: 'img', 'aria-label': s.pkAlt });
-    box.innerHTML = `<div class="pk-title" aria-hidden="true">PREHISTORIK</div>
-      <div class="pk-world" aria-hidden="true"><div class="pk-sun"></div><div class="pk-hill"></div>
-      ${pixelSVG(CAVEMAN, CAVE_PAL, 'pk-cave')}${pixelSVG(DINO, DINO_PAL, 'pk-dino')}<div class="pk-ground"></div></div>
+    box.innerHTML = `<img class="pk-img" src="assets/prehistorik.jpg" alt="" width="460" height="215" decoding="async">
       <div class="pk-status" aria-hidden="true">${esc(s.loading)}</div>`;
     term.cursor.remove();
     term.out.append(box);
@@ -969,7 +930,7 @@
     term.scroll();
   }
 
-  const GAME_DIR = 'C:\\user\\gabriela\\realtime\\prehistorik';
+  const GAME_DIR = 'C:\\user\\realtime\\prehistorik';
 
   async function sceneDOS(root, seq, ctx) {
     root.classList.add('crt', 'dos');
@@ -1011,7 +972,7 @@
     await term.type(seq, s.phone, { cls: 'hi', speed: 40 });
     await seq.wait(700);
     term.line('');
-    await term.type(seq, 'cd user\\gabriela\\realtime\\prehistorik', { prefix: 'C:\\> ', speed: 95 });
+    await term.type(seq, 'cd user\\realtime\\prehistorik', { prefix: 'C:\\> ', speed: 95 });
     await seq.wait(600);
     await term.type(seq, 'prehistorik.exe', { prefix: GAME_DIR + '> ', speed: 95 });
     await seq.wait(400);
@@ -1191,15 +1152,60 @@
     }
 
     function openSupaplex() {
-      const body = el('div', { class: 'w98-body' },
-        `<div class="w98-pic" style="background:#000">${supaplexSVG(s.supAlt)}</div><div class="w98-status">${esc(s.supStatus)}</div>`);
-      mkWin('supaplex', { title: s.supTitle, icon: ICON.supaplex, body, cls: 'fit', pos: ['calc(100% - 420px)', '40px', '380px', '250px'] });
+      if (wins.has('supaplex')) { mkWin('supaplex'); return; }
+      const pic = el('div', { class: 'w98-pic sp-pic', 'data-noskip': '' },
+        `<img src="assets/supaplex.jpg" alt="${esc(s.supAlt)}" width="560" height="315" decoding="async"><span class="sp-start">${esc(s.supStart)}</span>`);
+      const status = el('div', { class: 'w98-status' }, esc(s.supStatus));
+      const body = el('div', { class: 'w98-body' });
+      body.append(pic, status);
+      const rec = mkWin('supaplex', { title: s.supTitle, icon: ICON.supaplex, body, cls: 'fit', pos: ['calc(100% - 420px)', '40px', '380px', '250px'] });
       ctx.sfx('jingle');
+
+      // Tiny playable level: Murphy eats base and infotrons, walls and zonks block, the exit wins.
+      const grid = SUPAPLEX.map((r) => [...r]);
+      let my = grid.findIndex((r) => r.includes('m'));
+      let mx = grid[my].indexOf('m');
+      let playing = false, won = false;
+      const draw = () => { pic.innerHTML = supaplexSVG(s.supMaze, grid.map((r) => r.join(''))); };
+      const start = () => { if (playing) return; playing = true; draw(); };
+      const move = (dx, dy) => {
+        if (!playing) { start(); return; }
+        if (won) return;
+        const nx = mx + dx, ny = my + dy;
+        const c = grid[ny] && grid[ny][nx];
+        if (!c || c === 'w' || c === 'z') { ctx.sfx('err'); return; }
+        grid[my][mx] = ' ';
+        mx = nx; my = ny;
+        if (c === 'e') { won = true; ctx.sfx('jingle'); status.textContent = s.supWin; }
+        else ctx.sfx(c === 'i' ? 'ding' : 'click');
+        grid[my][mx] = 'm';
+        draw();
+      };
+      const KEYS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+      const onKey = (e) => {
+        if (!rec.el.isConnected) { document.removeEventListener('keydown', onKey, true); return; }
+        if (rec.el.hidden || !rec.el.classList.contains('active')) return;
+        const d = KEYS[e.key];
+        if (d) { e.preventDefault(); e.stopPropagation(); move(d[0], d[1]); }
+        else if (!playing && e.key.length === 1) { e.preventDefault(); e.stopPropagation(); start(); }
+      };
+      document.addEventListener('keydown', onKey, true);
+      ctx.onCleanup(() => document.removeEventListener('keydown', onKey, true));
+      // Touch / mouse: tap where you want Murphy to go, one step at a time.
+      pic.addEventListener('click', (e) => {
+        if (!playing) { start(); return; }
+        const svg = $('svg', pic);
+        const r = svg.getBoundingClientRect();
+        const tx = ((e.clientX - r.left) / r.width) * 16 - (mx + 0.5);
+        const ty = ((e.clientY - r.top) / r.height) * 8 - (my + 0.5);
+        if (Math.abs(tx) < 0.5 && Math.abs(ty) < 0.5) return;
+        if (Math.abs(tx) > Math.abs(ty)) move(Math.sign(tx), 0); else move(0, Math.sign(ty));
+      });
     }
 
     function openPhoto() {
       const body = el('div', { class: 'w98-body' },
-        `<div class="w98-pic">${childhoodSVG(s.photoAlt)}</div><div class="w98-status">${esc(s.photoStatus)}</div>`);
+        `<div class="w98-pic photo-pic"><img src="assets/childhood.jpg" alt="${esc(s.photoAlt)}" width="560" height="420" decoding="async"></div><div class="w98-status">${esc(s.photoStatus)}</div>`);
       mkWin('photo', { title: s.photoTitle, icon: ICON.photo, body, cls: 'fit', pos: ['calc(100% - 380px)', 'calc(100% - 330px)', '340px', '290px'] });
     }
 
@@ -2177,12 +2183,43 @@
   let nextTarget = null;
 
   function setBusy(b) { hud.hint.hidden = !b; }
-  function hideNext() { nextTarget = null; hud.next.hidden = true; }
+  function hideNext() { nextTarget = null; hud.next.hidden = true; hud.next.classList.remove('guide'); }
   function showNext(n) {
     nextTarget = n;
     const c = CH.find((x) => x.id === n);
     hud.next.textContent = t().nextTo(c ? c.name : '');
     hud.next.hidden = false;
+    hud.next.classList.add('guide');
+    guideToNext(n);
+  }
+
+  // A ghost mouse pointer glides to the Next button and clicks it (once per chapter),
+  // so it's obvious that's the way forward.
+  const guided = new Set();
+  const GHOST = '<svg viewBox="0 0 16 24" aria-hidden="true"><path d="M1 1v19l5-5 3.5 7.5 3-1.4L9 13.8h7z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+  function guideToNext(n) {
+    if (guided.has(n) || reduced || !hud.next.animate) return;
+    guided.add(n);
+    setTimeout(() => {
+      if (nextTarget !== n) return;
+      const b = hud.next.getBoundingClientRect();
+      if (!b.width) return;
+      const g = el('div', { class: 'ghost-cursor', 'aria-hidden': 'true' }, GHOST);
+      document.body.append(g);
+      const x0 = innerWidth * 0.5, y0 = innerHeight * 0.45;
+      const x1 = b.left + b.width * 0.6, y1 = b.top + b.height * 0.55;
+      const at = (x, y, k = 1) => `translate(${x}px, ${y}px) scale(${k})`;
+      const a = g.animate([
+        { transform: at(x0, y0), opacity: 0 },
+        { transform: at(x0, y0), opacity: 1, offset: 0.12 },
+        { transform: at(x1, y1), opacity: 1, offset: 0.62, easing: 'ease-in' },
+        { transform: at(x1, y1, 0.8), opacity: 1, offset: 0.7 },
+        { transform: at(x1, y1), opacity: 1, offset: 0.78 },
+        { transform: at(x1, y1), opacity: 0 },
+      ], { duration: 2600, easing: 'ease-in-out' });
+      setTimeout(() => { if (nextTarget === n) { hud.next.classList.add('press'); sfx('click'); setTimeout(() => hud.next.classList.remove('press'), 180); } }, 2600 * 0.7);
+      a.onfinish = () => g.remove();
+    }, 700);
   }
 
   function go(id, opts = {}) {
@@ -2299,7 +2336,7 @@
     pk = { close };
     ov.addEventListener('pointerdown', close);
     (async () => {
-      term.line('C:\\> cd user\\gabriela\\realtime\\prehistorik');
+      term.line('C:\\> cd user\\realtime\\prehistorik');
       term.line(GAME_DIR + '> prehistorik.exe');
       await launchPrehistorik(term, q);
       term.line(t().dos.gabriela, 'hi');
@@ -2325,7 +2362,8 @@
     if (pk) { if (!IGNORE.has(e.key)) { pk.close(); e.preventDefault(); } return; }
     if (!cur) return;
     if (cur.id === 'power') {
-      if (IGNORE.has(e.key)) return;
+      if (IGNORE.has(e.key) || powerPanel) return;
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.power-skip')) return;
       e.preventDefault();
       startFromPower();
       return;
@@ -2352,7 +2390,7 @@
   document.addEventListener('pointerdown', unlockAudio, { capture: true });
   hud.stage.addEventListener('pointerdown', (e) => {
     if (!cur) return;
-    if (cur.id === 'power') { startFromPower(); return; }
+    if (cur.id === 'power') { if (!powerPanel && !e.target.closest('[data-noskip]')) startFromPower(); return; }
     if (e.target.closest('button, a, input, [data-noskip]')) return;
     cur.seq.skip();
   });

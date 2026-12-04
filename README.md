@@ -27,5 +27,5 @@ Vanilla HTML/CSS/JS, no build step. Open `index.html` in a browser.
 - `prefers-reduced-motion`: no flicker/scanlines, text appears line by line.
 
 ## Publishing
-It lives in `/retro`, so the current site is untouched. To make it the main page, move these files to the repo
-root and change the `PDF` paths (and the two links in `index.html`) from `../CV-…pdf` to `CV-…pdf`.
+Served from the repo root by GitHub Pages (https://panasabena.github.io/). Push to `main` to publish.
+The PDFs next to `index.html` are the ones the download buttons point to.
