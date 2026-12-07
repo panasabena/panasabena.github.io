@@ -40,7 +40,7 @@
         key: 'Press any key to turn on',
         tap: 'Tap to turn on',
         sub: 'Sound is on. Mute it anytime, top right.',
-        skip: 'Skip intro →',
+        skip: 'Skip intro & download CV (PDF)',
         dlTitle: 'Download the CV',
         dlSub: 'Same content, PDF format.',
         back: '← Or watch the story',
@@ -152,7 +152,7 @@
         key: 'Presioná cualquier tecla para encender',
         tap: 'Tocá para encender',
         sub: 'Con sonido. Podés silenciarlo arriba a la derecha.',
-        skip: 'Saltar intro →',
+        skip: 'Saltar intro y descargar CV (PDF)',
         dlTitle: 'Descargar el CV',
         dlSub: 'El mismo contenido, en PDF.',
         back: '← O mirá la historia',
@@ -876,7 +876,7 @@
         <button type="button" class="power-btn" aria-label="${esc(touch ? p.tap : p.key)}">${ICON.power}</button>
         <p class="power-title">${esc(touch ? p.tap : p.key)}</p>
         <p class="power-sub">${esc(p.sub)}</p>
-        <button type="button" class="power-skip" data-noskip>${esc(p.skip)}</button>
+        <button type="button" class="power-skip" data-noskip><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>${esc(p.skip)}</span></button>
       </div>
       <div class="power-dl" data-noskip hidden>
         <p class="power-title">${esc(p.dlTitle)}</p>
@@ -894,6 +894,10 @@
       $('.power-btn', root).focus({ preventScroll: true });
     });
     if (!touch) $('.power-btn', root).focus({ preventScroll: true });
+    // Point the ghost cursor at the shortcut, so the PDF route is obvious.
+    const skipBtn = $('.power-skip', root);
+    const ok = () => skipBtn.isConnected && !powerPanel;
+    setTimeout(() => { if (ok()) ghostTo(skipBtn, ok); }, 1600);
   }
 
   async function sceneOpening(root, seq, ctx) {
@@ -2198,28 +2202,30 @@
   const guided = new Set();
   const GHOST = '<svg viewBox="0 0 16 24" aria-hidden="true"><path d="M1 1v19l5-5 3.5 7.5 3-1.4L9 13.8h7z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg>';
   function guideToNext(n) {
-    if (guided.has(n) || reduced || !hud.next.animate) return;
+    if (guided.has(n)) return;
     guided.add(n);
-    setTimeout(() => {
-      if (nextTarget !== n) return;
-      const b = hud.next.getBoundingClientRect();
-      if (!b.width) return;
-      const g = el('div', { class: 'ghost-cursor', 'aria-hidden': 'true' }, GHOST);
-      document.body.append(g);
-      const x0 = innerWidth * 0.5, y0 = innerHeight * 0.45;
-      const x1 = b.left + b.width * 0.6, y1 = b.top + b.height * 0.55;
-      const at = (x, y, k = 1) => `translate(${x}px, ${y}px) scale(${k})`;
-      const a = g.animate([
-        { transform: at(x0, y0), opacity: 0 },
-        { transform: at(x0, y0), opacity: 1, offset: 0.12 },
-        { transform: at(x1, y1), opacity: 1, offset: 0.62, easing: 'ease-in' },
-        { transform: at(x1, y1, 0.8), opacity: 1, offset: 0.7 },
-        { transform: at(x1, y1), opacity: 1, offset: 0.78 },
-        { transform: at(x1, y1), opacity: 0 },
-      ], { duration: 2600, easing: 'ease-in-out' });
-      setTimeout(() => { if (nextTarget === n) { hud.next.classList.add('press'); sfx('click'); setTimeout(() => hud.next.classList.remove('press'), 180); } }, 2600 * 0.7);
-      a.onfinish = () => g.remove();
-    }, 700);
+    setTimeout(() => { if (nextTarget === n) ghostTo(hud.next, () => nextTarget === n); }, 700);
+  }
+
+  function ghostTo(target, valid) {
+    if (reduced || !target.animate) return;
+    const b = target.getBoundingClientRect();
+    if (!b.width) return;
+    const g = el('div', { class: 'ghost-cursor', 'aria-hidden': 'true' }, GHOST);
+    document.body.append(g);
+    const x0 = innerWidth * 0.5, y0 = Math.min(innerHeight * 0.45, b.top - 120);
+    const x1 = b.left + b.width * 0.6, y1 = b.top + b.height * 0.55;
+    const at = (x, y, k = 1) => `translate(${x}px, ${y}px) scale(${k})`;
+    const a = g.animate([
+      { transform: at(x0, y0), opacity: 0 },
+      { transform: at(x0, y0), opacity: 1, offset: 0.12 },
+      { transform: at(x1, y1), opacity: 1, offset: 0.62, easing: 'ease-in' },
+      { transform: at(x1, y1, 0.8), opacity: 1, offset: 0.7 },
+      { transform: at(x1, y1), opacity: 1, offset: 0.78 },
+      { transform: at(x1, y1), opacity: 0 },
+    ], { duration: 2600, easing: 'ease-in-out' });
+    setTimeout(() => { if (valid()) { target.classList.add('press'); sfx('click'); setTimeout(() => target.classList.remove('press'), 180); } }, 2600 * 0.7);
+    a.onfinish = () => g.remove();
   }
 
   function go(id, opts = {}) {

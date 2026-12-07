@@ -249,6 +249,21 @@ body[data-scene="2"] .next-btn.guide::after { border-color: #fff; }
   background: transparent; border: 1px solid transparent;
 }
 .power-skip:hover, .power-skip:focus-visible, .power-back:hover, .power-back:focus-visible { color: var(--dos); border-color: var(--dos-dim); outline: 0; }
+.power-skip {
+  position: relative; display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 30px; padding: 8px 16px; font-size: 22px;
+  color: var(--dos); border-color: var(--dos-dim); text-shadow: 0 0 5px var(--dos-glow);
+}
+.power-skip svg { width: 18px; height: 18px; flex: none; }
+.power-skip:hover, .power-skip:focus-visible { background: var(--dos); color: #000; text-shadow: none; }
+.power-skip::after {
+  content: ""; position: absolute; inset: -3px; border: 2px solid var(--dos); pointer-events: none;
+  animation: ring-sm 1.5s ease-out infinite;
+}
+@keyframes ring-sm { from { opacity: 0.9; transform: scale(1); } to { opacity: 0; transform: scale(1.05, 1.35); } }
+@media (max-width: 480px) { .power-skip { font-size: 19px; padding: 8px 12px; } }
+.power-skip.press { transform: scale(0.95); }
+.rm .power-skip::after { animation: none; opacity: 0; }
 .power-dl { cursor: default; }
 .power-dl-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 26px; }
 .power-dl-btn {
