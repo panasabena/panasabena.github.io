@@ -41,6 +41,7 @@
         tap: 'Tap to turn on',
         sub: 'Sound is on. Mute it anytime, top right.',
         skip: 'Skip intro & download CV (PDF)',
+        start: 'Turn on & watch the story',
         dlTitle: 'Download the CV',
         dlSub: 'Same content, PDF format.',
         back: '← Or watch the story',
@@ -153,6 +154,7 @@
         tap: 'Tocá para encender',
         sub: 'Con sonido. Podés silenciarlo arriba a la derecha.',
         skip: 'Saltar intro y descargar CV (PDF)',
+        start: 'Encender y ver la historia',
         dlTitle: 'Descargar el CV',
         dlSub: 'El mismo contenido, en PDF.',
         back: '← O mirá la historia',
@@ -876,7 +878,7 @@
         <button type="button" class="power-btn" aria-label="${esc(touch ? p.tap : p.key)}">${ICON.power}</button>
         <p class="power-title">${esc(touch ? p.tap : p.key)}</p>
         <p class="power-sub">${esc(p.sub)}</p>
-        <button type="button" class="power-skip" data-noskip><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>${esc(p.skip)}</span></button>
+        <div class="power-choices"><button type="button" class="power-choice power-start"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>${esc(p.start)}</span></button><button type="button" class="power-choice power-skip" data-noskip><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>${esc(p.skip)}</span></button></div>
       </div>
       <div class="power-dl" data-noskip hidden>
         <p class="power-title">${esc(p.dlTitle)}</p>
@@ -894,10 +896,6 @@
       $('.power-btn', root).focus({ preventScroll: true });
     });
     if (!touch) $('.power-btn', root).focus({ preventScroll: true });
-    // Point the ghost cursor at the shortcut, so the PDF route is obvious.
-    const skipBtn = $('.power-skip', root);
-    const ok = () => skipBtn.isConnected && !powerPanel;
-    setTimeout(() => { if (ok()) ghostTo(skipBtn, ok); }, 1600);
   }
 
   async function sceneOpening(root, seq, ctx) {
